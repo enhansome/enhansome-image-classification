@@ -17,11 +17,11 @@
                 "id": 73328905,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-21T11:35:08Z",
-                "open_issues": 1261,
+                "last_commit": "2026-11-22T11:35:09Z",
+                "open_issues": 1262,
                 "owner": "pytorch",
                 "repo": "vision",
-                "stars": 18023,
+                "stars": 18026,
                 "topics": [
                   "computer-vision",
                   "machine-learning"
@@ -174,11 +174,11 @@
                 "id": 73328905,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-21T11:35:08Z",
-                "open_issues": 1261,
+                "last_commit": "2026-11-22T11:35:09Z",
+                "open_issues": 1262,
                 "owner": "pytorch",
                 "repo": "vision",
-                "stars": 18023,
+                "stars": 18026,
                 "topics": [
                   "computer-vision",
                   "machine-learning"
@@ -386,11 +386,11 @@
                 "id": 73328905,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-21T11:35:08Z",
-                "open_issues": 1261,
+                "last_commit": "2026-11-22T11:35:09Z",
+                "open_issues": 1262,
                 "owner": "pytorch",
                 "repo": "vision",
-                "stars": 18023,
+                "stars": 18026,
                 "topics": [
                   "computer-vision",
                   "machine-learning"
@@ -736,11 +736,11 @@
                 "id": 73328905,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-21T11:35:08Z",
-                "open_issues": 1261,
+                "last_commit": "2026-11-22T11:35:09Z",
+                "open_issues": 1262,
                 "owner": "pytorch",
                 "repo": "vision",
-                "stars": 18023,
+                "stars": 18026,
                 "topics": [
                   "computer-vision",
                   "machine-learning"
@@ -968,7 +968,7 @@
                 "open_issues": 30,
                 "owner": "liuzhuang13",
                 "repo": "DenseNet",
-                "stars": 4870,
+                "stars": 4871,
                 "topics": [
                   "deep-learning"
                 ]
@@ -2567,7 +2567,7 @@
                 "open_issues": 42,
                 "owner": "Jongchan",
                 "repo": "attention-module",
-                "stars": 2234,
+                "stars": 2235,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:55:10.815Z"
@@ -2731,7 +2731,7 @@
                 "open_issues": 42,
                 "owner": "Jongchan",
                 "repo": "attention-module",
-                "stars": 2234,
+                "stars": 2235,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:55:10.815Z"
@@ -3844,7 +3844,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-22T00:42:37.274Z",
+    "last_updated": "2026-11-23T01:09:26.728Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of deep learning image classification papers and codes",
@@ -3856,7 +3856,7 @@
       "open_issues": 2,
       "owner": "weiaicunzai",
       "repo": "awesome-image-classification",
-      "stars": 3072,
+      "stars": 3073,
       "topics": [
         "awesome",
         "awesome-list",
