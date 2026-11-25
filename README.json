@@ -17,11 +17,11 @@
                 "id": 73328905,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-23T11:36:00Z",
-                "open_issues": 1265,
+                "last_commit": "2026-11-24T11:35:45Z",
+                "open_issues": 1263,
                 "owner": "pytorch",
                 "repo": "vision",
-                "stars": 18027,
+                "stars": 18028,
                 "topics": [
                   "computer-vision",
                   "machine-learning"
@@ -174,11 +174,11 @@
                 "id": 73328905,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-23T11:36:00Z",
-                "open_issues": 1265,
+                "last_commit": "2026-11-24T11:35:45Z",
+                "open_issues": 1263,
                 "owner": "pytorch",
                 "repo": "vision",
-                "stars": 18027,
+                "stars": 18028,
                 "topics": [
                   "computer-vision",
                   "machine-learning"
@@ -297,7 +297,7 @@
                 "open_issues": 106,
                 "owner": "kuangliu",
                 "repo": "pytorch-cifar",
-                "stars": 6454,
+                "stars": 6453,
                 "topics": [
                   "pytorch"
                 ]
@@ -386,11 +386,11 @@
                 "id": 73328905,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-23T11:36:00Z",
-                "open_issues": 1265,
+                "last_commit": "2026-11-24T11:35:45Z",
+                "open_issues": 1263,
                 "owner": "pytorch",
                 "repo": "vision",
-                "stars": 18027,
+                "stars": 18028,
                 "topics": [
                   "computer-vision",
                   "machine-learning"
@@ -736,11 +736,11 @@
                 "id": 73328905,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-23T11:36:00Z",
-                "open_issues": 1265,
+                "last_commit": "2026-11-24T11:35:45Z",
+                "open_issues": 1263,
                 "owner": "pytorch",
                 "repo": "vision",
-                "stars": 18027,
+                "stars": 18028,
                 "topics": [
                   "computer-vision",
                   "machine-learning"
@@ -2249,10 +2249,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-16T22:46:00Z",
-                "open_issues": 1272,
+                "open_issues": 1271,
                 "owner": "tensorflow",
                 "repo": "models",
-                "stars": 77635,
+                "stars": 77634,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:55:10.815Z"
@@ -2330,7 +2330,7 @@
                 "id": 96946693,
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-10T16:57:34Z",
+                "last_commit": "2026-11-24T18:19:13Z",
                 "open_issues": 318,
                 "owner": "tensorflow",
                 "repo": "tpu",
@@ -3265,7 +3265,7 @@
                 "id": 96946693,
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-10T16:57:34Z",
+                "last_commit": "2026-11-24T18:19:13Z",
                 "open_issues": 318,
                 "owner": "tensorflow",
                 "repo": "tpu",
@@ -3521,7 +3521,7 @@
                 "open_issues": 138,
                 "owner": "google-research",
                 "repo": "vision_transformer",
-                "stars": 12780,
+                "stars": 12783,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:55:10.815Z"
@@ -3844,7 +3844,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-24T05:01:13.120Z",
+    "last_updated": "2026-11-25T03:48:13.007Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of deep learning image classification papers and codes",
