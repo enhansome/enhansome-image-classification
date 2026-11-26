@@ -17,11 +17,11 @@
                 "id": 73328905,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-24T11:35:45Z",
-                "open_issues": 1263,
+                "last_commit": "2026-11-25T11:36:08Z",
+                "open_issues": 1264,
                 "owner": "pytorch",
                 "repo": "vision",
-                "stars": 18028,
+                "stars": 18030,
                 "topics": [
                   "computer-vision",
                   "machine-learning"
@@ -45,7 +45,7 @@
                 "open_issues": 61,
                 "owner": "keras-team",
                 "repo": "keras-applications",
-                "stars": 1987,
+                "stars": 1988,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:55:10.815Z"
@@ -66,7 +66,7 @@
                 "open_issues": 61,
                 "owner": "keras-team",
                 "repo": "keras-applications",
-                "stars": 1987,
+                "stars": 1988,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:55:10.815Z"
@@ -174,11 +174,11 @@
                 "id": 73328905,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-24T11:35:45Z",
-                "open_issues": 1263,
+                "last_commit": "2026-11-25T11:36:08Z",
+                "open_issues": 1264,
                 "owner": "pytorch",
                 "repo": "vision",
-                "stars": 18028,
+                "stars": 18030,
                 "topics": [
                   "computer-vision",
                   "machine-learning"
@@ -223,7 +223,7 @@
                 "open_issues": 61,
                 "owner": "keras-team",
                 "repo": "keras-applications",
-                "stars": 1987,
+                "stars": 1988,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:55:10.815Z"
@@ -386,11 +386,11 @@
                 "id": 73328905,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-24T11:35:45Z",
-                "open_issues": 1263,
+                "last_commit": "2026-11-25T11:36:08Z",
+                "open_issues": 1264,
                 "owner": "pytorch",
                 "repo": "vision",
-                "stars": 18028,
+                "stars": 18030,
                 "topics": [
                   "computer-vision",
                   "machine-learning"
@@ -414,7 +414,7 @@
                 "open_issues": 61,
                 "owner": "keras-team",
                 "repo": "keras-applications",
-                "stars": 1987,
+                "stars": 1988,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:55:10.815Z"
@@ -736,11 +736,11 @@
                 "id": 73328905,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-24T11:35:45Z",
-                "open_issues": 1263,
+                "last_commit": "2026-11-25T11:36:08Z",
+                "open_issues": 1264,
                 "owner": "pytorch",
                 "repo": "vision",
-                "stars": 18028,
+                "stars": 18030,
                 "topics": [
                   "computer-vision",
                   "machine-learning"
@@ -1217,7 +1217,7 @@
                 "open_issues": 61,
                 "owner": "keras-team",
                 "repo": "keras-applications",
-                "stars": 1987,
+                "stars": 1988,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:55:10.815Z"
@@ -1486,7 +1486,7 @@
                 "open_issues": 134,
                 "owner": "jfzhang95",
                 "repo": "pytorch-deeplab-xception",
-                "stars": 2997,
+                "stars": 2998,
                 "topics": [
                   "deeplab-v3-plus",
                   "drn",
@@ -1514,7 +1514,7 @@
                 "open_issues": 61,
                 "owner": "keras-team",
                 "repo": "keras-applications",
-                "stars": 1987,
+                "stars": 1988,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:55:10.815Z"
@@ -1617,7 +1617,7 @@
                 "open_issues": 61,
                 "owner": "keras-team",
                 "repo": "keras-applications",
-                "stars": 1987,
+                "stars": 1988,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:55:10.815Z"
@@ -2071,7 +2071,7 @@
                 "open_issues": 61,
                 "owner": "keras-team",
                 "repo": "keras-applications",
-                "stars": 1987,
+                "stars": 1988,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:55:10.815Z"
@@ -3482,7 +3482,7 @@
                 "open_issues": 95,
                 "owner": "huawei-noah",
                 "repo": "Efficient-AI-Backbones",
-                "stars": 4429,
+                "stars": 4430,
                 "topics": [
                   "convolutional-neural-networks",
                   "efficient-inference",
@@ -3521,7 +3521,7 @@
                 "open_issues": 138,
                 "owner": "google-research",
                 "repo": "vision_transformer",
-                "stars": 12783,
+                "stars": 12784,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:55:10.815Z"
@@ -3598,7 +3598,7 @@
                 "open_issues": 41,
                 "owner": "whai362",
                 "repo": "PVT",
-                "stars": 1907,
+                "stars": 1908,
                 "topics": [
                   "backbone",
                   "detection",
@@ -3721,7 +3721,7 @@
                 "open_issues": 95,
                 "owner": "huawei-noah",
                 "repo": "Efficient-AI-Backbones",
-                "stars": 4429,
+                "stars": 4430,
                 "topics": [
                   "convolutional-neural-networks",
                   "efficient-inference",
@@ -3822,7 +3822,7 @@
                 "open_issues": 41,
                 "owner": "whai362",
                 "repo": "PVT",
-                "stars": 1907,
+                "stars": 1908,
                 "topics": [
                   "backbone",
                   "detection",
@@ -3844,7 +3844,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-25T03:48:13.007Z",
+    "last_updated": "2026-11-26T03:13:40.396Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of deep learning image classification papers and codes",
@@ -3856,7 +3856,7 @@
       "open_issues": 2,
       "owner": "weiaicunzai",
       "repo": "awesome-image-classification",
-      "stars": 3073,
+      "stars": 3072,
       "topics": [
         "awesome",
         "awesome-list",
