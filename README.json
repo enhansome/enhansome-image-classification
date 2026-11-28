@@ -17,11 +17,11 @@
                 "id": 73328905,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-26T11:36:11Z",
-                "open_issues": 1263,
+                "last_commit": "2026-11-27T11:36:04Z",
+                "open_issues": 1264,
                 "owner": "pytorch",
                 "repo": "vision",
-                "stars": 18033,
+                "stars": 18036,
                 "topics": [
                   "computer-vision",
                   "machine-learning"
@@ -174,11 +174,11 @@
                 "id": 73328905,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-26T11:36:11Z",
-                "open_issues": 1263,
+                "last_commit": "2026-11-27T11:36:04Z",
+                "open_issues": 1264,
                 "owner": "pytorch",
                 "repo": "vision",
-                "stars": 18033,
+                "stars": 18036,
                 "topics": [
                   "computer-vision",
                   "machine-learning"
@@ -386,11 +386,11 @@
                 "id": 73328905,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-26T11:36:11Z",
-                "open_issues": 1263,
+                "last_commit": "2026-11-27T11:36:04Z",
+                "open_issues": 1264,
                 "owner": "pytorch",
                 "repo": "vision",
-                "stars": 18033,
+                "stars": 18036,
                 "topics": [
                   "computer-vision",
                   "machine-learning"
@@ -542,7 +542,7 @@
                 "open_issues": 0,
                 "owner": "nutszebra",
                 "repo": "resnet_in_resnet",
-                "stars": 3,
+                "stars": 2,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:55:10.815Z"
@@ -570,7 +570,7 @@
                 "open_issues": 1,
                 "owner": "yueatsprograms",
                 "repo": "Stochastic_Depth",
-                "stars": 482,
+                "stars": 481,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:55:10.815Z"
@@ -643,7 +643,7 @@
                 "open_issues": 24,
                 "owner": "szagoruyko",
                 "repo": "wide-residual-networks",
-                "stars": 1312,
+                "stars": 1311,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:55:10.815Z"
@@ -736,11 +736,11 @@
                 "id": 73328905,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-26T11:36:11Z",
-                "open_issues": 1263,
+                "last_commit": "2026-11-27T11:36:04Z",
+                "open_issues": 1264,
                 "owner": "pytorch",
                 "repo": "vision",
-                "stars": 18033,
+                "stars": 18036,
                 "topics": [
                   "computer-vision",
                   "machine-learning"
@@ -764,7 +764,7 @@
                 "open_issues": 7,
                 "owner": "forresti",
                 "repo": "SqueezeNet",
-                "stars": 2223,
+                "stars": 2222,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:55:10.815Z"
@@ -968,7 +968,7 @@
                 "open_issues": 30,
                 "owner": "liuzhuang13",
                 "repo": "DenseNet",
-                "stars": 4873,
+                "stars": 4874,
                 "topics": [
                   "deep-learning"
                 ]
@@ -1238,7 +1238,7 @@
                 "open_issues": 10,
                 "owner": "facebookresearch",
                 "repo": "ResNeXt",
-                "stars": 1927,
+                "stars": 1926,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:55:10.815Z"
@@ -1486,7 +1486,7 @@
                 "open_issues": 134,
                 "owner": "jfzhang95",
                 "repo": "pytorch-deeplab-xception",
-                "stars": 2998,
+                "stars": 2996,
                 "topics": [
                   "deeplab-v3-plus",
                   "drn",
@@ -1665,7 +1665,7 @@
                 "open_issues": 48,
                 "owner": "shicai",
                 "repo": "MobileNet-Caffe",
-                "stars": 1270,
+                "stars": 1269,
                 "topics": [
                   "caffe",
                   "imagenet",
@@ -1877,7 +1877,7 @@
             "open_issues": 17,
             "owner": "ucbdrive",
             "repo": "dla",
-            "stars": 440,
+            "stars": 439,
             "topics": []
           },
           "first_seen": "2026-08-28T04:55:10.815Z"
@@ -2252,7 +2252,7 @@
                 "open_issues": 1271,
                 "owner": "tensorflow",
                 "repo": "models",
-                "stars": 77634,
+                "stars": 77636,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:55:10.815Z"
@@ -2362,7 +2362,7 @@
                 "open_issues": 16,
                 "owner": "hujie-frank",
                 "repo": "SENet",
-                "stars": 3655,
+                "stars": 3656,
                 "topics": [
                   "caffe",
                   "gpu",
@@ -3022,7 +3022,7 @@
                 "open_issues": 9,
                 "owner": "kuan-wang",
                 "repo": "pytorch-mobilenet-v3",
-                "stars": 806,
+                "stars": 805,
                 "topics": [
                   "classification",
                   "imagenet",
@@ -3105,7 +3105,7 @@
                 "open_issues": 10,
                 "owner": "xiaochus",
                 "repo": "MobileNetV3",
-                "stars": 242,
+                "stars": 241,
                 "topics": [
                   "image-classification",
                   "keras",
@@ -3482,7 +3482,7 @@
                 "open_issues": 95,
                 "owner": "huawei-noah",
                 "repo": "Efficient-AI-Backbones",
-                "stars": 4430,
+                "stars": 4431,
                 "topics": [
                   "convolutional-neural-networks",
                   "efficient-inference",
@@ -3521,7 +3521,7 @@
                 "open_issues": 138,
                 "owner": "google-research",
                 "repo": "vision_transformer",
-                "stars": 12785,
+                "stars": 12786,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:55:10.815Z"
@@ -3570,7 +3570,7 @@
                 "open_issues": 20,
                 "owner": "facebookresearch",
                 "repo": "deit",
-                "stars": 4346,
+                "stars": 4345,
                 "topics": []
               },
               "first_seen": "2026-08-28T04:55:10.815Z"
@@ -3721,7 +3721,7 @@
                 "open_issues": 95,
                 "owner": "huawei-noah",
                 "repo": "Efficient-AI-Backbones",
-                "stars": 4430,
+                "stars": 4431,
                 "topics": [
                   "convolutional-neural-networks",
                   "efficient-inference",
@@ -3844,7 +3844,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T03:18:34.087Z",
+    "last_updated": "2026-11-28T02:58:26.397Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of deep learning image classification papers and codes",
